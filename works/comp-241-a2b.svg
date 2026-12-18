@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- イオン交換樹脂パッケージ 正面デザイン A案ブラッシュアップ（A2b）：高級感・品質重視
+     A2からの変更点（2026-12-16、ユーザー選択）：
+       1. 容量バッジを正面右上に大きく配置（紺地に白文字「5L」、金リング付き）
+       2. 用途アイコン4つを正面下部の紺帯に横並びで配置（洗車／アクアリウム／純水器／ワイヤーカット）
+       5. 透明窓を一回り大きくし、琥珀色の樹脂ビーズをしっかり見せる
+     形状：PP三方袋（表裏2面）。寸法は添付.aiテンプレート準拠（本データの W180×H260mm は仮寸法）。
+     ※ 仕事ページの指定寸法・展開図はテンプレート内のみのため、納品時に必ずクライアント指定の展開図へ差し替えること。
+     Illustratorで開き「別名で保存 → Illustrator (*.AI)」で .ai 化可能。文字はアウトライン化すること。
+     ※ 「5L」はデザイン上の仮置き。容量の確定値はクライアント指定で差し替えること。仕様欄もプレースホルダのまま。
+     架空の数値（500g、粒径、除去性能の断定表現、「MADE IN JAPAN」「食品衛生法適合」等）は一切入れていない。
+     2026-12-16修正：ワイヤーカットアイコンを描き直し（ヘッド＋ノズル＋細ワイヤー＋白ベタのワーク＋火花）、
+     フッター「CLEAN • SAFE • RELIABLE」を下部ウェーブ帯から窓下の紺地（y167）へ移動。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="260mm" viewBox="0 0 180 260">
+  <defs>
+    <linearGradient id="waveA2b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E6FB8"/>
+      <stop offset="0.45" stop-color="#0B3D91"/>
+      <stop offset="1" stop-color="#072A66"/>
+    </linearGradient>
+    <linearGradient id="waveBottomA2b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B3D91"/>
+      <stop offset="0.5" stop-color="#1E6FB8"/>
+      <stop offset="1" stop-color="#0B3D91"/>
+    </linearGradient>
+    <linearGradient id="goldA2b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B08D2E"/>
+      <stop offset="0.5" stop-color="#E8C86A"/>
+      <stop offset="1" stop-color="#B08D2E"/>
+    </linearGradient>
+    <radialGradient id="beadAmber" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#F2D488"/>
+      <stop offset="1" stop-color="#D9A441"/>
+    </radialGradient>
+    <radialGradient id="beadPale" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#F7E9B8"/>
+      <stop offset="1" stop-color="#E8C86A"/>
+    </radialGradient>
+    <!-- マット質感：微細ドット柄 -->
+    <pattern id="matteA2b" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.35" fill="#0B3D91" opacity="0.05"/>
+      <circle cx="3" cy="3" r="0.35" fill="#0B3D91" opacity="0.04"/>
+    </pattern>
+  </defs>
+  <!-- 仕上がり線（裁ち落とし3mmは外枠） -->
+  <rect x="0" y="0" width="180" height="260" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="180" height="260" fill="url(#matteA2b)"/>
+  <rect x="0" y="0" width="180" height="260" fill="none" stroke="#C00000" stroke-width="0.3" stroke-dasharray="2,1.5"/>
+  <!-- 上部ウェーブ帯 -->
+  <rect x="0" y="0" width="180" height="22" fill="#0B3D91"/>
+  <path d="M0,22 Q11,12 22,22 T45,22 T67,22 T90,22 T112,22 T135,22 T157,22 T180,22 L180,14 L0,14 Z" fill="#7FB8E6"/>
+  <path d="M0,22 Q11,16 22,22 T45,22 T67,22 T90,22 T112,22 T135,22 T157,22 T180,22" fill="none" stroke="#E8C86A" stroke-width="0.5" opacity="0.9"/>
+  <!-- 容量バッジ（右上・上部帯から吊るすシール型）※「5L」は仮置き、確定値はクライアント指定で差し替え -->
+  <circle cx="158" cy="30" r="14" fill="#0B3D91" stroke="url(#goldA2b)" stroke-width="1.2"/>
+  <text x="158" y="35" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5L</text>
+  <!-- タイトル -->
+  <text x="82" y="62" font-family="sans-serif" font-size="19" font-weight="bold" fill="#0B3D91" text-anchor="middle">イオン交換樹脂</text>
+  <text x="82" y="80" font-family="sans-serif" font-size="9" letter-spacing="3" fill="#0B3D91" text-anchor="middle">ION EXCHANGE RESIN</text>
+  <text x="82" y="94" font-family="sans-serif" font-size="6.5" fill="#333333" text-anchor="middle">水処理用</text>
+  <!-- 中段：波帯（多層グラデーション＋細波） -->
+  <path d="M0,104 Q22,94 45,102 T90,100 T135,102 T180,98 L180,166 L0,166 Z" fill="url(#waveA2b)"/>
+  <path d="M0,108 Q22,100 45,106 T90,104 T135,106 T180,102" fill="none" stroke="#7FB8E6" stroke-width="1.2" opacity="0.55"/>
+  <path d="M0,116 Q25,108 50,114 T100,113 T150,115 T180,111" fill="none" stroke="#BFE0F5" stroke-width="0.8" opacity="0.5"/>
+  <!-- 箔押し風ゴールドライン（波帯の上縁） -->
+  <path d="M0,104 Q22,94 45,102 T90,100 T135,102 T180,98" fill="none" stroke="url(#goldA2b)" stroke-width="0.9"/>
+  <!-- 透明窓（大型化）：琥珀色の樹脂ビーズが見える -->
+  <rect x="42" y="112" width="96" height="46" rx="8" fill="#FCF7E8" stroke="#0B3D91" stroke-width="0.7"/>
+  <g stroke="#8A6D1B" stroke-width="0.3">
+    <circle cx="56" cy="124" r="7" fill="url(#beadAmber)"/>
+    <circle cx="72" cy="120" r="7" fill="url(#beadPale)"/>
+    <circle cx="88" cy="124" r="7" fill="url(#beadAmber)"/>
+    <circle cx="104" cy="120" r="7" fill="url(#beadPale)"/>
+    <circle cx="120" cy="124" r="7" fill="url(#beadAmber)"/>
+    <circle cx="64" cy="138" r="7" fill="url(#beadPale)"/>
+    <circle cx="80" cy="142" r="7" fill="url(#beadAmber)"/>
+    <circle cx="96" cy="138" r="7" fill="url(#beadPale)"/>
+    <circle cx="112" cy="142" r="7" fill="url(#beadAmber)"/>
+    <circle cx="128" cy="138" r="6" fill="url(#beadPale)"/>
+    <circle cx="48" cy="138" r="6" fill="url(#beadAmber)"/>
+    <circle cx="72" cy="152" r="6" fill="url(#beadAmber)"/>
+    <circle cx="104" cy="152" r="6" fill="url(#beadPale)"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="53" cy="121" r="2"/><circle cx="69" cy="117" r="2"/><circle cx="85" cy="121" r="2"/>
+    <circle cx="101" cy="117" r="2"/><circle cx="117" cy="121" r="2"/><circle cx="61" cy="135" r="2"/>
+    <circle cx="77" cy="139" r="2"/><circle cx="93" cy="135" r="2"/><circle cx="109" cy="139" r="2"/>
+  </g>
+  <!-- フッター：窓の下・アイコン帯の上の紺地に中央揃えで配置
+       2026-12-16修正：旧版は下部ウェーブ帯（y254）にあったが、モックアップでは下部がアイコン列のため
+       窓際の紺地へ移動。モックアップ側は波の下・窓の上の紺帯（対応位置）に入れている -->
+  <text x="90" y="167" font-family="sans-serif" font-size="5.5" letter-spacing="2" fill="#FFFFFF" text-anchor="middle">CLEAN • SAFE • RELIABLE</text>
+  <!-- 用途アイコン帯（紺地・白線画アイコン4つ＋ラベル） -->
+  <rect x="0" y="170" width="180" height="32" fill="#0B3D91"/>
+  <path d="M0,170 L180,170" stroke="url(#goldA2b)" stroke-width="0.7"/>
+  <!-- 洗車：車＋水滴 -->
+  <g transform="translate(33,184)" stroke="#FFFFFF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-11,4 L-11,-1 Q-11,-3 -8,-3 L-5,-7 L5,-7 L8,-3 L11,-3 Q11,-1 11,2 L11,4 Z"/>
+    <circle cx="-6" cy="5" r="2.4"/>
+    <circle cx="6" cy="5" r="2.4"/>
+    <path d="M0,-13 C1.2,-11.5 1.2,-10.5 0,-9.5 C-1.2,-10.5 -1.2,-11.5 0,-13 Z" fill="#7FB8E6" stroke="none"/>
+  </g>
+  <!-- アクアリウム：魚＋波線 -->
+  <g transform="translate(71,184)" stroke="#FFFFFF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="0" cy="0" rx="9" ry="5"/>
+    <path d="M9,0 L14,-4 L14,4 Z"/>
+    <circle cx="-5" cy="-1" r="0.9" fill="#FFFFFF" stroke="none"/>
+    <path d="M-6,4 Q-3,6 0,4 Q3,6 6,4" stroke-width="0.8"/>
+  </g>
+  <!-- 純水器：ボトル -->
+  <g transform="translate(109,184)" stroke="#FFFFFF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-6" y="-6" width="12" height="13" rx="3"/>
+    <rect x="-2.5" y="-10" width="5" height="4"/>
+    <path d="M-6,2 L6,2" stroke-width="0.8"/>
+  </g>
+  <!-- ワイヤーカット放電加工：機械ヘッド（ノズル付き）＋細いワイヤー＋ワーク（白ベタ＋切り込み）＋火花
+       2026-12-16修正：旧版は上下2つの中空矩形に見えて工作機械と分からなかったため描き直し -->
+  <g transform="translate(147,184)" stroke="#FFFFFF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-12" y="-14" width="24" height="8" rx="1.5"/>
+    <rect x="-2.5" y="-6" width="5" height="4" stroke-width="0.8"/>
+    <path d="M0,-2 L0,6" stroke-width="0.6"/>
+    <rect x="-10" y="6" width="20" height="6" rx="1" fill="#FFFFFF" stroke="none"/>
+    <path d="M0,6 L0,10" stroke="#0B3D91" stroke-width="1"/>
+    <path d="M0,2.6 L1,5 L3.8,6 L1,7 L0,9.4 L-1,7 L-3.8,6 L-1,5 Z" fill="#E8C86A" stroke="none"/>
+  </g>
+  <g font-family="sans-serif" font-size="5" fill="#FFFFFF" text-anchor="middle">
+    <text x="33" y="199">洗車</text>
+    <text x="71" y="199">アクアリウム</text>
+    <text x="109" y="199">純水器</text>
+    <text x="147" y="199">ワイヤーカット</text>
+  </g>
+  <!-- 仕様欄（枠のみ・文言はクライアント指定に差し替え） -->
+  <rect x="18" y="208" width="144" height="30" rx="4" fill="none" stroke="#0B3D91" stroke-width="0.6"/>
+  <path d="M18,212 L162,212" stroke="url(#goldA2b)" stroke-width="0.5"/>
+  <text x="24" y="221" font-family="sans-serif" font-size="6.5" font-weight="bold" fill="#0B3D91">製品仕様 / SPECIFICATIONS</text>
+  <text x="24" y="231" font-family="sans-serif" font-size="6" fill="#333333">内容量：［クライアント指定値を記入］</text>
+  <text x="24" y="236" font-family="sans-serif" font-size="5.5" fill="#333333">用途・保存方法・注意事項：［クライアント指定文言に差し替え］</text>
+  <!-- 下部ウェーブ帯（グラデーション＋装飾） -->
+  <path d="M0,242 Q30,230 60,240 T120,240 T180,238 L180,260 L0,260 Z" fill="url(#waveBottomA2b)"/>
+  <path d="M0,242 Q30,230 60,240 T120,240 T180,238" fill="none" stroke="url(#goldA2b)" stroke-width="0.8"/>
+  <!-- 注記 -->
+  <text x="90" y="258" font-family="sans-serif" font-size="3.5" fill="#FFFFFF" text-anchor="middle">※ 本データは仮寸法・仮文言です。寸法は添付テンプレート準拠、文言は確定値で差し替えてください。「5L」は仮置きです。</text>
+</svg>
