@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="260mm" viewBox="0 0 180 260">
+  <defs>
+    <linearGradient id="waveA2c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E6FB8"/>
+      <stop offset="0.45" stop-color="#0B3D91"/>
+      <stop offset="1" stop-color="#072A66"/>
+    </linearGradient>
+    <linearGradient id="waveBottomA2c" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B3D91"/>
+      <stop offset="0.5" stop-color="#1E6FB8"/>
+      <stop offset="1" stop-color="#0B3D91"/>
+    </linearGradient>
+    <linearGradient id="goldA2c" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B08D2E"/>
+      <stop offset="0.5" stop-color="#E8C86A"/>
+      <stop offset="1" stop-color="#B08D2E"/>
+    </linearGradient>
+    <radialGradient id="beadAmberA2c" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#F2D488"/>
+      <stop offset="1" stop-color="#D9A441"/>
+    </radialGradient>
+    <radialGradient id="beadPaleA2c" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#F7E9B8"/>
+      <stop offset="1" stop-color="#E8C86A"/>
+    </radialGradient>
+    
+    <pattern id="matteA2c" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.35" fill="#0B3D91" opacity="0.05"/>
+      <circle cx="3" cy="3" r="0.35" fill="#0B3D91" opacity="0.04"/>
+    </pattern>
+  </defs>
+  
+  <rect x="0" y="0" width="180" height="260" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="180" height="260" fill="url(#matteA2c)"/>
+  <rect x="0" y="0" width="180" height="260" fill="none" stroke="#C00000" stroke-width="0.3" stroke-dasharray="2,1.5"/>
+  
+  <rect x="0" y="0" width="180" height="72" fill="#0B3D91"/>
+  
+  <text x="90" y="36" font-family="sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">イオン交換樹脂</text>
+  <text x="90" y="49" font-family="sans-serif" font-size="7.5" letter-spacing="2.5" fill="#FFFFFF" text-anchor="middle">ION EXCHANGE RESIN</text>
+  
+  <path d="M28,53 L62,53" stroke="url(#goldA2c)" stroke-width="0.7"/>
+  <path d="M118,53 L152,53" stroke="url(#goldA2c)" stroke-width="0.7"/>
+  <text x="90" y="67" font-family="sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">MB-5</text>
+  
+  <text x="90" y="77" font-family="sans-serif" font-size="6" fill="#FFFFFF" text-anchor="middle">水処理用</text>
+  
+  <path d="M0,72 L180,72" stroke="url(#goldA2c)" stroke-width="0.9"/>
+  
+  <path d="M0,78 Q22,68 45,76 T90,74 T135,76 T180,72 L180,170 L0,170 Z" fill="url(#waveA2c)"/>
+  <path d="M0,82 Q22,74 45,80 T90,78 T135,80 T180,76" fill="none" stroke="#7FB8E6" stroke-width="1.2" opacity="0.55"/>
+  <path d="M0,90 Q25,82 50,88 T100,87 T150,89 T180,85" fill="none" stroke="#BFE0F5" stroke-width="0.8" opacity="0.5"/>
+  
+  <path d="M0,78 Q22,68 45,76 T90,74 T135,76 T180,72" fill="none" stroke="url(#goldA2c)" stroke-width="0.9"/>
+  
+  <rect x="57" y="106" width="66" height="42" rx="7" fill="#FCF7E8" stroke="#0B3D91" stroke-width="0.7"/>
+  <g stroke="#8A6D1B" stroke-width="0.3">
+    <circle cx="69" cy="116" r="6" fill="url(#beadAmberA2c)"/>
+    <circle cx="83" cy="113" r="6" fill="url(#beadPaleA2c)"/>
+    <circle cx="97" cy="116" r="6" fill="url(#beadAmberA2c)"/>
+    <circle cx="111" cy="113" r="6" fill="url(#beadPaleA2c)"/>
+    <circle cx="76" cy="128" r="6" fill="url(#beadPaleA2c)"/>
+    <circle cx="90" cy="131" r="6" fill="url(#beadAmberA2c)"/>
+    <circle cx="104" cy="128" r="6" fill="url(#beadPaleA2c)"/>
+    <circle cx="63" cy="128" r="5" fill="url(#beadAmberA2c)"/>
+    <circle cx="117" cy="128" r="5" fill="url(#beadPaleA2c)"/>
+    <circle cx="83" cy="141" r="5" fill="url(#beadAmberA2c)"/>
+    <circle cx="97" cy="141" r="5" fill="url(#beadPaleA2c)"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="67" cy="114" r="1.6"/><circle cx="81" cy="111" r="1.6"/><circle cx="95" cy="114" r="1.6"/>
+    <circle cx="109" cy="111" r="1.6"/><circle cx="74" cy="126" r="1.6"/><circle cx="88" cy="129" r="1.6"/>
+    <circle cx="102" cy="126" r="1.6"/>
+  </g>
+  
+  <text x="90" y="162" font-family="sans-serif" font-size="5.5" letter-spacing="2" fill="#FFFFFF" text-anchor="middle">CLEAN • SAFE • RELIABLE</text>
+  
+  <rect x="0" y="170" width="180" height="72" fill="#0B3D91"/>
+  
+  <rect x="24" y="169" width="132" height="30" rx="4" fill="#FFFFFF" stroke="#0B3D91" stroke-width="0.8"/>
+  <path d="M24,173 L156,173" stroke="url(#goldA2c)" stroke-width="0.5"/>
+  <text x="90" y="180" font-family="sans-serif" font-size="8" font-weight="bold" fill="#0B3D91" text-anchor="middle">約 ○○ L の純水が作れる</text>
+  <text x="90" y="191" font-family="sans-serif" font-size="6.5" fill="#0B3D91" text-anchor="middle">混合比　カチオン：アニオン ＝ 1：1.5</text>
+  
+  <rect x="18" y="212" width="144" height="30" rx="4" fill="#FFFFFF" stroke="#0B3D91" stroke-width="0.6"/>
+  <path d="M18,216 L162,216" stroke="url(#goldA2c)" stroke-width="0.5"/>
+  <text x="24" y="225" font-family="sans-serif" font-size="6.5" font-weight="bold" fill="#0B3D91">製品仕様 / SPECIFICATIONS</text>
+  <text x="24" y="234" font-family="sans-serif" font-size="6" fill="#333333">内容量：［クライアント指定値を記入］</text>
+  <text x="24" y="240" font-family="sans-serif" font-size="5" fill="#333333">用途・保存方法・注意事項：［指定文言に差し替え］</text>
+  
+  <path d="M0,246 Q30,234 60,244 T120,244 T180,242 L180,260 L0,260 Z" fill="url(#waveBottomA2c)"/>
+  <path d="M0,246 Q30,234 60,244 T120,244 T180,242" fill="none" stroke="url(#goldA2c)" stroke-width="0.8"/>
+  
+  <text x="90" y="258" font-family="sans-serif" font-size="3.5" fill="#FFFFFF" text-anchor="middle">※ 仮寸法・仮文言です。寸法は添付テンプレート準拠。「MB-5」「1：1.5」「約○○L」は仮置きです。</text>
+</svg>

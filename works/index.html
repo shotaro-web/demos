@@ -9,16 +9,12 @@
   main { max-width: 640px; margin: 0 auto; padding: 64px 24px; }
   h1 { font-size: 28px; letter-spacing: .08em; margin: 0 0 8px; }
   p.lead { color:#555; line-height: 1.9; margin: 0 0 40px; }
-  section.work { background:#fff; border:1px solid #e5ded4; border-radius: 10px; padding: 22px; margin: 0 0 24px; }
-  section.work h2 { font-size: 19px; margin: 0 0 6px; line-height: 1.5; }
-  p.meta { font-size: 12px; color:#999; font-family: sans-serif; margin: 0 0 16px; line-height: 1.8; }
-  p.desc { font-size: 14px; line-height: 1.9; margin: 0 0 16px; }
-  figure { margin: 0 0 14px; }
-  figure img { width: 100%; height: auto; display: block; border:1px solid #eee; border-radius: 6px; }
-  figure figcaption { font-size: 12px; color:#999; font-family: sans-serif; margin-top: 6px; }
-  ul.files { list-style: none; padding: 0; margin: 0; font-family: sans-serif; font-size: 13px; }
-  ul.files li { margin: 0 0 6px; }
-  ul.files a { color:#7a5c2e; }
+  a.genre { display:block; padding: 20px 22px; margin: 0 0 14px; background:#fff; border:1px solid #e5ded4; border-radius: 10px; color:#222; text-decoration:none; }
+  a.genre span { display:block; font-size: 12px; color:#999; letter-spacing:.15em; margin-bottom: 4px; font-family: sans-serif; }
+  a.genre h2 { font-size: 19px; margin: 0 0 6px; line-height: 1.5; }
+  a.genre p.count { font-size: 12px; color:#999; font-family: sans-serif; margin: 0 0 14px; }
+  a.genre img { width: 100%; height: auto; display: block; border:1px solid #eee; border-radius: 6px; }
+  a.genre:hover { border-color:#b8a888; }
   a.back { display:block; padding: 20px 22px; margin: 0 0 14px; background:#fff; border:1px solid #e5ded4; border-radius: 10px; color:#222; text-decoration:none; }
   a.back span { display:block; font-size: 12px; color:#999; letter-spacing:.15em; margin-bottom: 4px; font-family: sans-serif; }
   a.back:hover { border-color:#b8a888; }
@@ -28,45 +24,21 @@
 <body>
 <main>
   <h1>デザイン実績</h1>
-  <p class="lead">クラウドワークス／ランサーズ／ココナラで提案・納品したデザインの実績です。</p>
+  <p class="lead">クラウドワークス／ランサーズ／ココナラで提案・納品したデザインの実績です。ジャンル別にご覧いただけます。</p>
 
-  <section class="work">
-    <h2>YouTubeサムネイル（美容系チャンネル）</h2>
-    <p class="meta">石井まどか ／ クラウドワークス ／ 2026-12-17 ／ 検収完了（納品済み）</p>
-    <figure>
-      <img src="ishii-madoka-thumb-b-v3.jpg" alt="YouTubeサムネイル B案 v3（納品版）">
-      <figcaption>B案 v3（納品版）</figcaption>
-    </figure>
-    <figure>
-      <img src="ishii-madoka-thumb-b-v2.jpg" alt="YouTubeサムネイル B案 v2（初回納品版）">
-      <figcaption>B案 v2（初回納品版）</figcaption>
-    </figure>
-    <p class="desc">美容系YouTubeチャンネルのサムネイル。イラスト＋太字タイトル＋「3つのコツ」バンドで、スマホの小さい画面でも読みやすい構成。初回納品（v2）は検収で修正依頼となり、背景の整理と右下アイテムの移動でv3を作成し、検収完了。</p>
-  </section>
+  <a class="genre" href="youtube-thumbnail/">
+    <span>YOUTUBE THUMBNAIL</span>
+    <h2>YouTubeサムネイル</h2>
+    <p class="count">1件</p>
+    <img src="youtube-thumbnail/youtube-thumbnail-beauty-v3.jpg" alt="YouTubeサムネイル（美容系チャンネル）">
+  </a>
 
-  <section class="work">
-    <h2>イオン交換樹脂 パッケージデザイン3案</h2>
-    <p class="meta">サンエイ化学（株） ／ ランサーズ ／ 2026-12-16 ／ コンペ出品済み（審査中）</p>
-    <figure>
-      <img src="comp-241-a2b.jpg" alt="パッケージデザイン A2b">
-      <figcaption>A2b — 容量バッジ＋用途アイコン4つ、透明窓を大型化</figcaption>
-    </figure>
-    <figure>
-      <img src="comp-241-a2c.jpg" alt="パッケージデザイン A2c">
-      <figcaption>A2c — プロ・スペック重視、型番「MB-5」＋性能枠</figcaption>
-    </figure>
-    <figure>
-      <img src="comp-241-a2d.jpg" alt="パッケージデザイン A2d">
-      <figcaption>A2d — サムネイル重視、容量バッジ＋用途アイコン4つ</figcaption>
-    </figure>
-    <p class="desc">イオン交換樹脂のパッケージデザイン3案（ランサーズ・コンペ出品）。PP三方袋・表裏2面。白×濃紺のA案系統を3方向に展開。容量バッジ「5L」や型番「MB-5」などはデザイン上の仮置きで、確定値はクライアント指定で差し替え前提。</p>
-    <ul class="files">
-      <li><a href="comp-241-a2b.svg">A2b 正面ベクター（SVG）</a></li>
-      <li><a href="comp-241-a2c.svg">A2c 正面ベクター（SVG）</a></li>
-      <li><a href="comp-241-a2d.svg">A2d 正面ベクター（SVG）</a></li>
-      <li><a href="comp-241-back.svg">裏面ベクター（SVG）</a></li>
-    </ul>
-  </section>
+  <a class="genre" href="package-design/">
+    <span>PACKAGE DESIGN</span>
+    <h2>パッケージデザイン</h2>
+    <p class="count">1件（3案）</p>
+    <img src="package-design/package-resin-a2b.jpg" alt="イオン交換樹脂 パッケージデザイン">
+  </a>
 
   <a class="back" href="../"><span>BACK</span>shotaro.web トップへ戻る</a>
   <footer>ご相談は Instagram @shotaro.web のDMへどうぞ。</footer>
